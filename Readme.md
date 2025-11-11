@@ -6,10 +6,10 @@ A full-stack to-do list application built with:
 
 ---
 
-## Setup Instructions
+Setup Instructions
 
-### 1. Clone the Repository
-```bash
+Clone the Repository
+bash
 git clone https://github.com/Ernest-Macharia/to-do-app-live-interview.git
 cd to-do-app-live-interview
 
@@ -22,7 +22,7 @@ python manage.py makemigrations
 python manage.py migrate
 python manage.py runserver
 
-3️⃣ Frontend Setup
+Frontend Setup
 bash
 cd todo-frontend
 npm install
